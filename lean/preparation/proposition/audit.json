@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "组数零只增加空族的平凡情形，一组时次序条件为空。",
+      "clause": "full-claim",
+      "conclusion": "逐点总容量、支撑、精确基数、次序和分散性均保留。",
+      "definitions": "两两不交按不同下标量化，早组权重用于比较双方分数。",
+      "dependencies": "正性使总容量蕴涵每点的单项界，无需增加优化假设。",
+      "hypotheses": "锦标赛阶数至少是各需求和的十三倍。",
+      "nonvacuity": "一组需求一且有十三点时，均匀权重和任一单点即合格。",
+      "quantifiers": "任意有限正整数组满足规模界后，同时选权重族与集合族。",
+      "scope_and_credit": "Ai、Shi、Yuster 的多组选择引理。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9b7d1ddd30536d156676b8ba01f18b983bd19c83581ada39b47313d27b50a1b7",
+  "repository": "lean4human/L4H-20261216-060503-69DB-RamseyLemmaThreeThree",
+  "reviewer_operation": "site-review-myFtC00_Wb5MClX1zze22l13JTOkHRcleJj7mCIYhCU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 7 至 8 页引理 3.3 的单组上限从非负项之和至多一及正尺度立即推出，已计入合并条件。 单组选择不保证组间分数次序或全局容量，本条同步选择两族对象。",
+  "source_digest": "69170b54c8581589005bb764e2646cab01d700292c45456fe4b412c6bc7e82e5",
+  "target_id": "proposition"
+}
