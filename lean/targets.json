@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69DB-RamseyLemmaThreeThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8b54c09d38df9f3259c807cde673de05c8412de2682d214d0498ddd2c7b96e3b",
+      "source": {
+        "revision": "18a59885c200acefb7a8fc7223e1a2c59669e79b",
+        "path": "README.md",
+        "sha256": "69170b54c8581589005bb764e2646cab01d700292c45456fe4b412c6bc7e82e5",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 3, Lemma 3.3",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "If a tournament has at least $13\\sum_i h_i$ vertices for given positive sizes $h_i$, it has disjoint scattered sets of sizes $h_i$ supported by weightings $p_i$. At each vertex the sum of the scaled weights $12h_i p_i$ is at most one, and the earlier weighting scores every candidate in its own set at least as high as any later candidate.",
+          "title": "Disjoint scattered candidate sets with ordered tournament scores",
+          "value": "The simultaneous choices supply the capacity and separation used in the embedding proof."
+        },
+        "zh": {
+          "statement": "给定正整数 $h_i$，若锦标赛至少有 $13\\sum_i h_i$ 个顶点，则存在大小分别为 $h_i$ 的互不相交分散集，并分别位于权重 $p_i$ 的支撑中。每个顶点上的缩放权重 $12h_i p_i$ 之和至多为一，且较早的权重在自身候选集上的得分不低于任一较晚的候选顶点。",
+          "title": "具有有序锦标赛得分的互不相交分散候选集",
+          "value": "这些同时选出的集合提供嵌入证明所用的容量与分离条件。"
+        }
+      }
+    }
+  }
 }
